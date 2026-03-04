@@ -61,7 +61,7 @@ src/main/java/com/agendadorhorarios/
 ```json
 {
     "servico": "Cabelo",
-    "profissional": "Cabelereiro",
+    "profissional": "Cabeleireiro",
     "dataHoraAgendamento": "2026-03-03T10:00:00",
     "cliente": "Jamile",
     "telefoneCliente": "7199999999"
