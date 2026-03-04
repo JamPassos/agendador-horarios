@@ -60,8 +60,8 @@ src/main/java/com/agendadorhorarios/
 
 ```json
 {
-    "servico": "Unhas",
-    "profissional": "Manicure",
+    "servico": "Cabelo",
+    "profissional": "Cabelereiro",
     "dataHoraAgendamento": "2026-03-03T10:00:00",
     "cliente": "Jamile",
     "telefoneCliente": "7199999999"
@@ -85,10 +85,6 @@ Com a aplicacao rodando, acesse `http://localhost:8080/h2-console` com as config
 - Username: `sa`
 - Password: (vazio)
 
----
 
-## Testes
-
-Os endpoints foram testados utilizando o Postman
 
 
